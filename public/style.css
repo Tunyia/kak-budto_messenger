@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#messages {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+}
+
+#messages li {
+  padding: 5px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+form {
+  margin-top: 10px;
+}
+
+input {
+  width: 80%;
+  padding: 8px;
+}
+
+button {
+  padding: 8px;
+}
+
+.message {
+  margin-bottom: 6px;
+}
+
+.time {
+  color: gray;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.name {
+  font-weight: bold;
+  margin-right: 5px;
+}
